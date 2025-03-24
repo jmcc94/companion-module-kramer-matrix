@@ -1,1 +1,1 @@
-module.exports = require("@companion-module/tools/eslint/index.cjs")({});
+module.exports = require('@companion-module/tools/eslint/index.cjs')({})
